@@ -3,6 +3,8 @@ ImageEngine is a portable Windows desktop application that uses Pollinations AI 
 
 ## Features
 
+<img width="1078" height="676" alt="image" src="https://github.com/user-attachments/assets/f87aed8f-eb49-4a5e-ad7a-833357911a00" />
+
 - **Model Selection**: Choose between different AI models (e.g., zimage, flux, turbo).
 - **Prompt Engineering**: Easy-to-use text area for your creative prompts.
 - **Aspect Ratio Control**: Square, Landscape (16:9, 4:3), and Portrait (9:16) options.
